@@ -1,0 +1,53 @@
+# Build artifacts
+*.zip
+.thumbnail
+node_modules/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# Large generated files
+XiaoCar Showcase.html
+index_remote.html
+
+# Personal / non-project files
+checkup-*.pdf
+new Photos/
+
+# Root-level duplicates (originals are in firmware/, hardware/, showcase/)
+/XiaoCar.ino
+/pcb-3d.png
+/schematic-dark.png
+/schematic-light.png
+/image-slot.js
+/support.js
+/datenschutz.html
+/impressum.html
+/XiaoCar Showcase.dc.html
+/XiaoCar Showcase.html
+
+# Raw uploads (organized copies in hardware/)
+/uploads/
+
+# Screenshots
+/screenshots/
+
+# Showcase website (not part of the build repo)
+/showcase/
+
+# Assets that are duplicated in hardware/
+/assets/schematic-*.png
+/assets/schematic-*.pdf
+/assets/schematic.pdf
+/assets/pcb-3d.png
+/assets/cad-chassis.png
+/assets/demo.mp4
+/assets/tan-*.jpeg
+/assets/teal-*.jpeg
