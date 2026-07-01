@@ -13,6 +13,13 @@ desktop.ini
 # Claude Code
 .claude/
 
+# External tool outputs
+/gemini/
+/review/
+
+# Showcase site (deployed privately)
+/site-index.html
+
 # Large generated files
 XiaoCar Showcase.html
 index_remote.html
